@@ -28,6 +28,8 @@ public:
       throw out_of_range("Vector size should be greater than zero");
     pMem = new T[sz]();// {}; // У типа T д.б. констуктор по умолчанию
   }
+
+ 
   TDynamicVector(T* arr, size_t s) : sz(s)
   {
     assert((arr != nullptr) && ("TDynamicVector ctor requires non-nullptr arg"));
@@ -70,8 +72,12 @@ public:
       return *this;
   }
 
-  TDynamicVector& operator=(TDynamicVector&& v) noexcept //присваивание rvalue
+  TDynamicVector& operator=(TDynamicVector&& v) noexcept
   {
+      if (this == &v) {
+          return *this;
+      }
+      delete[] pMem;
       sz = v.sz;
       pMem = v.pMem;
       v.pMem = nullptr;
@@ -102,7 +108,7 @@ public:
   }
 
   // сравнение
-  bool operator==(const TDynamicVector& v) const noexcept //
+  bool operator==(const TDynamicVector& v) const noexcept 
   {
       if (this == &v) {
           return 1;
@@ -117,6 +123,7 @@ public:
       }
       return 1;
   }
+
   bool operator!=(const TDynamicVector& v) const noexcept
   {
       return !(*this == v);
@@ -127,7 +134,7 @@ public:
   {
       TDynamicVector tmp(*this);
       for (int i = 0; i < size(); i++) {
-          tmp[i] += val;
+          tmp[i] = tmp[i] + val;
       }
       return tmp;
   }
@@ -135,7 +142,7 @@ public:
   {
       TDynamicVector tmp(*this);
       for (int i = 0; i < size(); i++) {
-          tmp[i] -= val;
+          tmp[i] = tmp[i] - val;
       }
       return tmp;
   }
@@ -143,7 +150,7 @@ public:
   {
       TDynamicVector tmp(*this);
       for (int i = 0; i < size(); i++) {
-          tmp[i] *= val;
+          tmp[i] = tmp[i] * val;
       }
       return tmp;
   }
@@ -156,7 +163,7 @@ public:
           throw std::exception ("size !=");
       }
       for (int i = 0; i < size(); i++) {
-          tmp[i] += v[i];
+          tmp[i] = tmp[i] + v[i];
       }
       return tmp;
   }
@@ -167,7 +174,7 @@ public:
           throw std::exception ("size !=");
       }
       for (int i = 0; i < size(); i++) {
-          tmp[i] -= v[i];
+          tmp[i] = tmp[i] - v[i];
       }
       return tmp;
   }
@@ -236,9 +243,6 @@ public:
   // сравнение
   bool operator==(const TDynamicMatrix& m) const noexcept
   {
-      if (this == &m) {
-          return 1;
-      }
       if (sz != m.sz) {
           return 0;
       }
@@ -248,6 +252,7 @@ public:
       return 1;
 
   }
+
   size_t size() {
       return (*this).sz;
   }
@@ -279,6 +284,11 @@ public:
           tmp2 = 0;
       }
       return tmp;
+  }
+
+  bool operator!=(const TDynamicMatrix& m) const noexcept
+  {
+      return !(*this == m);
   }
 
   // матрично-векторные операции
@@ -330,6 +340,7 @@ public:
   }
   friend ostream& operator<<(ostream& ostr, const TDynamicMatrix& v)
   {
+      ostr << "\n";
       for (int i = 0; i < v.size(); i++) {
           for (int j = 0; j < v.size(); j++) {
               if (j >= i) {
