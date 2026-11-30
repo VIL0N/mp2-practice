@@ -14,7 +14,7 @@ public:
 		top_ind = -1;
 	}
 	stack(size_t sz, T* elems, size_t num_elem) {
-		if (sz == 0|| num_elem >sz||num_elem == 0) throw std::exception("out of range");
+		if (sz == 0|| num_elem >sz) throw std::exception("out of range");
 		size = sz;
 		pMem = new T[size];
 		for (int i = 0; i < num_elem; i++) {
@@ -43,12 +43,14 @@ public:
 	}
 
 	T top() const {
-		if (isEmpty() == 1) throw std::exception("out of range");
+		if (isEmpty() == 1) throw std::exception("out of range, stack is empty");
 		return pMem[top_ind];
 	}
 
-	void push(T& elem) {
-		if (isFull() == 1) throw std::exception("out of range");
+	T topInd() const { return top_ind; }
+
+	void push(const T& elem) {
+		if (isFull() == 1) throw std::exception("a lot of elems out of range");
 		pMem[++top_ind] = elem;
 	}
 	void pop() {
@@ -63,40 +65,55 @@ public:
 		return top_ind == -1;
 	}
 
-	const stack<T> operator = (const stack<T>& st) {
+	const stack<T>& operator = (const stack<T>& st) {
+		if (this == &st) {
+			return *this;
+		}
+		stack<T> tmp(st);
+		if (this->size != st.size) {
+			T* tmp2 = new T[st.size];
+			delete[] pMem;
+			pMem = tmp2;
+		}
 		size = st.size;
 		top_ind = st.top_ind;
-		pMem = new T[size];
-		for (int i = 0; i <= top_ind; i++) {
-			pMem[i] = st[i];
+		for (int i = top_ind; i >=0; i--) {
+			pMem[i] = tmp.top();
+			tmp.pop();
 		}
 		return *this;
 	}
 
 	stack<T> operator = (stack<T>&& st) {
+		if (this == &st) {
+			return *this;
+		}
 		size = st.size;
 		top_ind = st.top_ind;
 		pMem = st.pMem;
 		st.pMem = nullptr;
 		st.size = 0;
 		st.top_ind = -1;
+		return *this;
 	}
 
 	size_t stract_size() {
 		return size;
 	}
-	bool operator == (const stack<T>& st) {
+
+	bool operator == (const stack<T>& st) const {
 		if (this == &st) return 1;
 		if (size != st.size) return 0;
-		for (int i = 0; i < size; i++) {
+		for (int i = 0; i <= st.top_ind; i++) {
 			if (pMem[i] != st.pMem[i]) return 0;
 		}
 		return 1;
 	}
+
 	friend std::istream& operator>>(std::istream& istr, stack<T>& st) {
 		int n;
 		istr >> n;
-		for (int i = 0; i <= st.top_ind;i++) {
+		for (int i = 0; i <= n;i++) {
 			istr >> st.pMem[i];
 		}
 		st.top_ind = n;
@@ -105,7 +122,7 @@ public:
 	friend std::ostream& operator<<(std::ostream& ostr, const stack<T>& st) {
 		ostr << st.top_ind;
 		for (int i = 0; i <= st.top_ind;i++) {
-			ostr << st.pMem[i] ;
+			ostr << st.pMem[i] << " ";
 		}
 		return ostr;
 	}
