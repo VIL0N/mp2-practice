@@ -47,8 +47,6 @@ public:
 		return pMem[top_ind];
 	}
 
-	T topInd() const { return top_ind; }
-
 	void push(const T& elem) {
 		if (isFull() == 1) throw std::exception("a lot of elems out of range");
 		pMem[++top_ind] = elem;
@@ -88,6 +86,7 @@ public:
 		if (this == &st) {
 			return *this;
 		}
+		delete [] pMem;
 		size = st.size;
 		top_ind = st.top_ind;
 		pMem = st.pMem;
