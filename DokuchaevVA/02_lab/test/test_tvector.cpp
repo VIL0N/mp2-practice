@@ -3,6 +3,7 @@
 #include <gtest.h>
 using namespace std;
 const int CNT = 10;
+
 TEST(TDynamicVector, can_create_vector_with_positive_length)
 {
   ASSERT_NO_THROW(TDynamicVector<int> v(CNT));
@@ -48,13 +49,13 @@ TEST(TDynamicVector, can_get_size)
   EXPECT_EQ(CNT, v.size());
 }
 
-//TEST(TDynamicVector, can_set_and_get_element)
-//{
-//  TDynamicVector<int> v(4);
-//  v[0] = 4;
-//
-//  EXPECT_EQ(4, v[0]);
-//}
+TEST(TDynamicVector, can_set_and_get_element)
+{
+  TDynamicVector<int> v(4);
+  v[0] = 4;
+
+  EXPECT_EQ(4, v[0]);
+}
 
 TEST(TDynamicVector, throws_when_set_element_with_negative_index)
 {
@@ -166,7 +167,7 @@ TEST(TDynamicVector, can_multiply_scalar_by_vector)
 
 TEST(TDynamicVector, can_add_vectors_with_equal_size)
 {
-	TDynamicVector<int> v1(CNT); // todo exp
+	TDynamicVector<int> v1(CNT);
 	TDynamicVector<int> v2(CNT);
 	TDynamicVector<int> exp(CNT);
 	for (int i = 0; i < CNT; i++) {
@@ -186,7 +187,7 @@ TEST(TDynamicVector, cant_add_vectors_with_not_equal_size)
 
 TEST(TDynamicVector, can_subtract_vectors_with_equal_size)
 {
-	TDynamicVector<int> v1(CNT); // todo exp
+	TDynamicVector<int> v1(CNT);
 	TDynamicVector<int> v2(CNT);
 	TDynamicVector<int> exp(CNT);
 	for (int i = 0; i < CNT; i++) {
@@ -217,7 +218,7 @@ TEST(TDynamicVector, can_multiply_vectors_with_equal_size)
 TEST(TDynamicVector, cant_multiply_vectors_with_not_equal_size)
 {
 	TDynamicVector<int> v1(CNT);
-	TDynamicVector<int> v2(CNT + CNT);
+	TDynamicVector<int> v2(CNT + 1);
 	ASSERT_ANY_THROW(v1 * v2);
 }
 

@@ -1,5 +1,4 @@
 #include "tmatrix.h"
-
 #include <gtest.h>
 
 TEST(TDynamicMatrix, can_create_matrix_with_positive_length)
@@ -160,7 +159,7 @@ TEST(TDynamicMatrix, cant_mult_matrix_dif_size) {
 	TDynamicMatrix<int> m2(10);
 	ASSERT_ANY_THROW(m1 * m2);
 }
-TEST(TDynamicMatrix, can_mult_matrix_vector_equal_size) { // todo
+TEST(TDynamicMatrix, can_mult_matrix_vector_equal_size) {
 	TDynamicMatrix<int> m1(5,1);
 	TDynamicVector<int> exp(5);
 	TDynamicVector<int> v(5);

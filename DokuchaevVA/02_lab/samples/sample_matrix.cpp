@@ -10,21 +10,32 @@
 
 void main()
 {
-  TDynamicMatrix<int> a(5), b(5), c(5);
-  int i, j;
+    TDynamicMatrix<int> a(5), b(5), c(5), k(5), d(5);
+    int i, j;
+    int arr[5]{1, 2, 3, 4, 5};
+    TDynamicVector<int> v(arr, 5), f(arr, 5);
 
   setlocale(LC_ALL, "Russian");
   cout << "Тестирование класса работы с матрицами"
     << endl;
   for (i = 0; i < 5; i++)
-    for (j = i; j < 5; j++ )
+    for (j = 0; j < 5-i; j++ )
     {
-      a[i][j] =  i * 10 + j;
-      b[i][j] = (i * 10 + j) * 100;
+      a[i][j] =  i+1;
+      b[i][j] = j+1;
     }
   c = a + b;
+  k = a * b;
+  d = a * 5;
+  f = a * v;
   cout << "Matrix a = " << endl << a << endl;
   cout << "Matrix b = " << endl << b << endl;
   cout << "Matrix c = a + b" << endl << c << endl;
+  cout << "Matrix k = a * b" << endl << k << endl;
+  cout << "Matrix d = a * 5" << endl << d << endl;
+  cout << "vector f = a * v" << endl << f << endl;
+
+
+
 }
 //---------------------------------------------------------------------------

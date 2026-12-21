@@ -178,14 +178,14 @@ public:
       }
       return tmp;
   }
-  T operator*(const TDynamicVector& v) noexcept(noexcept(T()))
+  T operator*(const TDynamicVector& v)
   {
       if (sz != v.sz) {
           throw std::exception("size!=");
       }
       T tmp = 0;
       for (int i = 0; i < sz; i++) {
-          tmp += v[i] * pMem[i];
+          tmp = tmp + (v[i] * pMem[i]);
       }
       return tmp;
   }
