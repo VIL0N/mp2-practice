@@ -1,19 +1,29 @@
-#include <iostream>
-#include "stack.h"
-#define MAXSIZE 100
 #ifndef POSTFIX_H
 #define POSTFIX_H
+
+#include <iostream>
+#include <string>
+#include "stack.h"
+#define MAXSIZE 100
+
 class postfix_form {
-	std::string infix; // то что дано
-	double alphabet[26]{};// алфавит букв, тут все буквы перечислены. —юда же будем вводить значени€
-	bool entered[26]{};//есть или нет буква? узнаем отсюда
+	std::string infix;
+
+	struct Operand {
+		std::string name;
+		double value;
+	};
+	stack<Operand> operands;
+
+	bool contains(const std::string& name) const;
+	double getValue(const std::string& name) const;
+
 public:
-	void inputValues(); //вводим значени€ букв
+	void inputValues(std::istream& input = std::cin, std::ostream& output = std::cout);
 	int priority(char symbol) const;
 	postfix_form(const std::string& str);
-	stack<char> getPostfix();
+	stack<std::string> getPostfix();
 	double calculate();
-
 };
 
 #endif // !POSTFIX_H

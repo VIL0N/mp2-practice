@@ -37,8 +37,15 @@ int main(){
         if (st == 2) {
             cout << "write: \n";
             string a;
-            cin >> a;
+            getline(cin, a);
             postfix_form pf(a);
+            stack<string> tokens = pf.getPostfix();
+            cout << "Postfix: ";
+            while (!tokens.isEmpty()) {
+                cout << tokens.top() << ' ';
+                tokens.pop();
+            }
+            cout << '\n';
             pf.inputValues();
             cout<<pf.calculate();
         }
