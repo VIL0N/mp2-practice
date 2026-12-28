@@ -35,8 +35,10 @@ int main(){
             return 0;
         }
         if (st == 2) {
-            postfix_form pf("A+B*C=");
-            pf.getPostfix();
+            cout << "write: \n";
+            string a;
+            cin >> a;
+            postfix_form pf(a);
             pf.inputValues();
             cout<<pf.calculate();
         }

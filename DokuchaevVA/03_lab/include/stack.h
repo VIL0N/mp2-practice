@@ -112,15 +112,15 @@ public:
 	friend std::istream& operator>>(std::istream& istr, stack<T>& st) {
 		int n;
 		istr >> n;
-		for (int i = 0; i <= n;i++) {
+		for (int i = 0; i < n;i++) {
 			istr >> st.pMem[i];
 		}
-		st.top_ind = n;
+		st.top_ind = n-1;
 		return istr;
 	}
 	friend std::ostream& operator<<(std::ostream& ostr, const stack<T>& st) {
-		ostr << st.top_ind;
-		for (int i = 0; i <= st.top_ind;i++) {
+		ostr << (st.top_ind + 1) << " ";	
+		for (int i = 0; i < st.top_ind+1;i++) {
 			ostr << st.pMem[i] << " ";
 		}
 		return ostr;

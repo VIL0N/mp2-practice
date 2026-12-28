@@ -4,7 +4,7 @@
 #include "postfix_form.h"
 #define MAXSIZE 100
 
-int postfix_form::priority(char symbol) {
+int postfix_form::priority(char symbol) const{
 	if ((symbol == '*') || (symbol == '/')) return 3;
 	if ((symbol == '+') || (symbol == '-')) return 2;
 	if ((symbol == '(')) return 1;
@@ -12,22 +12,24 @@ int postfix_form::priority(char symbol) {
 	return -1;
 
 }
-postfix_form::postfix_form(const std::string& str) : infix(str), postfix(infix.size()) {
+postfix_form::postfix_form(const std::string& str) : infix(str) {
+	getPostfix();
+};
+stack<char> postfix_form::getPostfix() {
 	bool expOperand = true;
 	int balanse = 0;
 	bool foundEq = false;
-	stack<char> stack1(MAXSIZE);
-	stack<char> stack2(MAXSIZE);
+	stack<char> stack1(MAXSIZE); //symbol
+	stack<char> stack2(MAXSIZE); //operarors
 
 	for (char symbol : infix) {
 		if ((symbol >= 'A') && (symbol <= 'Z') && (expOperand == true) && (foundEq == 0)) {
 			stack1.push(symbol);
-			entered[symbol - 'A']++;
+			entered[symbol - 'A'] = true;
 			expOperand = false;
 		}
-
 		else if (((symbol == '-') || (symbol == '+') || (symbol == '*') || (symbol == '/')) && (expOperand == false) && (foundEq == 0)) {
-			if (stack2.isEmpty() == 0) {
+			if (stack2.isEmpty() == 0) {//не пустой
 				if (priority(symbol) > priority(stack2.top())) stack2.push(symbol);
 				else {
 					while ((stack2.isEmpty() == 0) && (priority(symbol) <= priority(stack2.top()))) {
@@ -40,12 +42,12 @@ postfix_form::postfix_form(const std::string& str) : infix(str), postfix(infix.s
 			else stack2.push(symbol);
 			expOperand = true;
 		}
-		else if (symbol == '(') {
+		else if (symbol == '(' && expOperand) {
 			stack2.push(symbol);
 			balanse++;
 		}
 
-		else if (symbol == ')') {
+		else if (symbol == ')' && !expOperand && balanse > 0) {
 			while (stack2.top() != '(') {
 				stack1.push(stack2.top());
 				stack2.pop();
@@ -68,13 +70,18 @@ postfix_form::postfix_form(const std::string& str) : infix(str), postfix(infix.s
 			throw std::exception("wrong infix form");
 		}
 	}
+
+
 	if (foundEq == 0 || balanse>0) throw std::exception("wrong infix form");
-	while (stack1.isEmpty() == 0) {
-		postfix.push(stack1.top());
+
+	stack<char> result(MAXSIZE);
+	while (!stack1.isEmpty()) {
+		result.push(stack1.top());
 		stack1.pop();
 	}
+	return result;
 }
-void postfix_form::inputValues() {
+void postfix_form::inputValues()  {
 	int i = 0;
 	while (i != 26) {
 		if (entered[i] == true) {
@@ -85,17 +92,10 @@ void postfix_form::inputValues() {
 	}
 	std::cout << '\n';
 }
-void postfix_form::getPostfix() {
-	stack<char> tmp1(postfix);
 
-	while (tmp1.isEmpty() == 0) {
-		std::cout << tmp1.top();
-		tmp1.pop();
-	}
-}
-double postfix_form::calculate() { 
-	stack<double> tmp(postfix.stract_size());
-	stack<char> tmp2(postfix);
+double postfix_form::calculate() {
+	stack<char> tmp2 = getPostfix();
+	stack<double> tmp(tmp2.stract_size());
 
 	while (tmp2.isEmpty() == 0) {
 		if (tmp2.top() >= 'A' && tmp2.top() <= 'Z') {
