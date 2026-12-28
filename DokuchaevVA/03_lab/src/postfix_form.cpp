@@ -5,6 +5,7 @@
 #define MAXSIZE 100
 
 int postfix_form::priority(char symbol) const{
+	if (symbol == '~') return 4;
 	if ((symbol == '*') || (symbol == '/')) return 3;
 	if ((symbol == '+') || (symbol == '-')) return 2;
 	if ((symbol == '(')) return 1;
@@ -27,6 +28,9 @@ stack<char> postfix_form::getPostfix() {
 			stack1.push(symbol);
 			entered[symbol - 'A'] = true;
 			expOperand = false;
+		}
+		else if (symbol == '-' && expOperand) {
+			stack2.push('~');
 		}
 		else if (((symbol == '-') || (symbol == '+') || (symbol == '*') || (symbol == '/')) && (expOperand == false) && (foundEq == 0)) {
 			if (stack2.isEmpty() == 0) {//не пустой
@@ -100,6 +104,12 @@ double postfix_form::calculate() {
 	while (tmp2.isEmpty() == 0) {
 		if (tmp2.top() >= 'A' && tmp2.top() <= 'Z') {
 			tmp.push(alphabet[tmp2.top() - 'A']);
+			tmp2.pop();
+		}
+		else if (tmp2.top() == '~') {
+			double value = tmp.top();
+			tmp.pop();
+			tmp.push(-value);
 			tmp2.pop();
 		}
 		else if (tmp2.top() == '+' || tmp2.top() == '-'|| tmp2.top() == '*' || tmp2.top() == '/') {

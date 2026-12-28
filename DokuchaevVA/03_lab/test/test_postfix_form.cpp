@@ -19,7 +19,7 @@ TEST(postfix_test, can_apply_right_form) {
 }
 
 TEST(postfix_test, cant_apply_incorrect_form) {
-    ASSERT_ANY_THROW(postfix_form tmp("A++B="));
+    ASSERT_ANY_THROW(postfix_form tmp("-A++B="));
     ASSERT_ANY_THROW(postfix_form tmp("AB="));
     ASSERT_ANY_THROW(postfix_form tmp("A+B=="));
     ASSERT_ANY_THROW(postfix_form tmp("A=+B="));
@@ -34,3 +34,10 @@ TEST(postfix_test, cant_apply_incorrect_form) {
 //    int exp = 5;
 //    ASSERT_EQ(tmp2.calculate(), exp);
 //}
+
+TEST(postfix_test, unary_minus) {
+    EXPECT_ANY_THROW(postfix_form pf("-="));
+    EXPECT_ANY_THROW(postfix_form pf("A*-="));
+    EXPECT_ANY_THROW(postfix_form pf("(-)="));
+    EXPECT_ANY_THROW(postfix_form pf("A-="));
+}
