@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\vladi\Desktop\proga\mp2-practice\DokuchaevVA\03_lab\gtest\gtest-all.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\vladi\Desktop\proga\mp2-practice\DokuchaevVA\03_lab\gtest\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{00E1D163-C1F0-3B35-86C9-5C3B1F93F7FA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

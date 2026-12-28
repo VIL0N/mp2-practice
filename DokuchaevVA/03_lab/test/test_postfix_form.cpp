@@ -8,14 +8,14 @@ TEST(postfix_test, priority_plus) {
     ASSERT_EQ(tmp.priority(symbol), 2);
 }
 
+TEST(postfix_test, can_apply_right_form) {
+    ASSERT_NO_THROW(postfix_form tmp("A+B+Ñ="));
+}
+
 TEST(postfix_test, priority_else) {
     postfix_form tmp("A+B=");
     char symbol = 'W';
     ASSERT_EQ(tmp.priority(symbol), -1);
-}
-
-TEST(postfix_test, can_apply_right_form) {
-    ASSERT_NO_THROW(postfix_form tmp("A+B="));
 }
 
 TEST(postfix_test, cant_apply_incorrect_form) {

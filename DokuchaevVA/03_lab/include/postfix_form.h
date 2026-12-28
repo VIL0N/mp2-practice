@@ -13,7 +13,7 @@ public:
 	postfix_form(const std::string& str);
 	stack<char> getPostfix();
 	double calculate();
-
+	//сделать const, + вектор пар название значение
 };
 
 #endif // !POSTFIX_H

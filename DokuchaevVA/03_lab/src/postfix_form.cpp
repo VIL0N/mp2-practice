@@ -24,6 +24,7 @@ stack<char> postfix_form::getPostfix() {
 	stack<char> stack2(MAXSIZE); //operarors
 
 	for (char symbol : infix) {
+		if (symbol == ' ' || symbol == '\t') continue;
 		if ((symbol >= 'A') && (symbol <= 'Z') && (expOperand == true) && (foundEq == 0)) {
 			stack1.push(symbol);
 			entered[symbol - 'A'] = true;
@@ -96,7 +97,6 @@ void postfix_form::inputValues()  {
 	}
 	std::cout << '\n';
 }
-
 double postfix_form::calculate() {
 	stack<char> tmp2 = getPostfix();
 	stack<double> tmp(tmp2.stract_size());

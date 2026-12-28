@@ -1,0 +1,10 @@
+^C:\USERS\VLADI\DESKTOP\PROGA\MP2-PRACTICE\DOKUCHAEVVA\03_LAB\GTEST\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/vladi/Desktop/proga/mp2-practice/DokuchaevVA/03_lab -BC:/Users/vladi/Desktop/proga/mp2-practice/DokuchaevVA/03_lab/sln --check-stamp-file C:/Users/vladi/Desktop/proga/mp2-practice/DokuchaevVA/03_lab/sln/gtest/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

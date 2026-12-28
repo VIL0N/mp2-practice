@@ -39,6 +39,13 @@ int main(){
             string a;
             cin >> a;
             postfix_form pf(a);
+            stack<char> tmp = pf.getPostfix();
+            cout << "Postfix: ";
+            while (!tmp.isEmpty()) {
+                cout << tmp.top();
+                tmp.pop();
+            }
+            cout << '\n';            
             pf.inputValues();
             cout<<pf.calculate();
         }

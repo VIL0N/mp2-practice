@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\sln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07F18834-0092-3760-BD39-7546AF7D14B7}|samples\\postfix_sample.vcxproj|C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\samples\\postfix_sample.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DEC57E5-4BE5-3AF9-9594-24FAD5EDB7F1}|test\\test_postfix_form.vcxproj|C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\test_main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DEC57E5-4BE5-3AF9-9594-24FAD5EDB7F1}|test\\test_postfix_form.vcxproj|C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DEC57E5-4BE5-3AF9-9594-24FAD5EDB7F1}|test\\test_postfix_form.vcxproj|C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\test_postfix_form.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{109A8A7B-418C-370F-8454-BCBD5850FF36}|src\\postfix_form.vcxproj|C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\include\\postfix_form.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{109A8A7B-418C-370F-8454-BCBD5850FF36}|src\\postfix_form.vcxproj|C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\src\\stack.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{109A8A7B-418C-370F-8454-BCBD5850FF36}|src\\postfix_form.vcxproj|C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\src\\postfix_form.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{109A8A7B-418C-370F-8454-BCBD5850FF36}|src\\postfix_form.vcxproj|C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\include\\stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DEC57E5-4BE5-3AF9-9594-24FAD5EDB7F1}|test\\test_postfix_form.vcxproj|C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\test_stack.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "postfix_sample.cpp",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\samples\\postfix_sample.cpp",
+              "RelativeDocumentMoniker": "..\\samples\\postfix_sample.cpp",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\samples\\postfix_sample.cpp",
+              "RelativeToolTip": "..\\samples\\postfix_sample.cpp",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvyEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-28T10:19:57.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "postfix_form.h",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\include\\postfix_form.h",
+              "RelativeDocumentMoniker": "..\\include\\postfix_form.h",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\include\\postfix_form.h",
+              "RelativeToolTip": "..\\include\\postfix_form.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-28T10:09:39.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "stack.h",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\include\\stack.h",
+              "RelativeDocumentMoniker": "..\\include\\stack.h",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\include\\stack.h",
+              "RelativeToolTip": "..\\include\\stack.h",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-28T10:09:24.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "postfix_form.cpp",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\src\\postfix_form.cpp",
+              "RelativeDocumentMoniker": "..\\src\\postfix_form.cpp",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\src\\postfix_form.cpp",
+              "RelativeToolTip": "..\\src\\postfix_form.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-28T10:07:47.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "stack.cpp",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\src\\stack.cpp",
+              "RelativeDocumentMoniker": "..\\src\\stack.cpp",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\src\\stack.cpp",
+              "RelativeToolTip": "..\\src\\stack.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-28T10:07:45.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "test_postfix_form.cpp",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\test_postfix_form.cpp",
+              "RelativeDocumentMoniker": "..\\test\\test_postfix_form.cpp",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\test_postfix_form.cpp",
+              "RelativeToolTip": "..\\test\\test_postfix_form.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-28T10:07:14.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "test_main.cpp",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\test_main.cpp",
+              "RelativeDocumentMoniker": "..\\test\\test_main.cpp",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\test_main.cpp",
+              "RelativeToolTip": "..\\test\\test_main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-28T10:07:12.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "test_stack.cpp",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\test_stack.cpp",
+              "RelativeDocumentMoniker": "..\\test\\test_stack.cpp",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\test_stack.cpp",
+              "RelativeToolTip": "..\\test\\test_stack.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-28T10:07:09.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "..\\test\\CMakeLists.txt",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\proga\\mp2-practice\\DokuchaevVA\\03_lab\\test\\CMakeLists.txt",
+              "RelativeToolTip": "..\\test\\CMakeLists.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-28T10:03:39.743Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
