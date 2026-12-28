@@ -48,7 +48,7 @@ stack<std::string> postfix_form::getPostfix() {
 			stack1.push(name);
 			if (!contains(name)) operands.push(Operand{name, 0.0});
 			expOperand = false;
-			continue; // i уже указывает на следующий знак
+			continue;
 		}
 		else if (((symbol == '-') || (symbol == '+') || (symbol == '*') || (symbol == '/')) && (expOperand == false) && (foundEq == 0)) {
 			if (stack2.isEmpty() == 0) {//не пустой
@@ -103,7 +103,7 @@ stack<std::string> postfix_form::getPostfix() {
 	}
 	return result;
 }
-void postfix_form::inputValues(std::istream& input, std::ostream& output) {
+void postfix_form::inputValues() {
 	stack<Operand> tmp1(operands);
 	stack<Operand> tmp2(MAXSIZE);
 
@@ -114,8 +114,8 @@ void postfix_form::inputValues(std::istream& input, std::ostream& output) {
 
 	while (!tmp2.isEmpty()) {
 		Operand var = tmp2.top();
-		output << "\nPlease write: " << var.name << "\n";
-		if (!(input >> var.value))
+		std::cout << "\nPlease write: " << var.name << "\n";
+		if (!(std::cin >> var.value))
 			throw std::invalid_argument("Expected a number");
 
 		tmp1.push(var);
@@ -123,7 +123,7 @@ void postfix_form::inputValues(std::istream& input, std::ostream& output) {
 	}
 
 	operands = tmp1;
-	output << '\n';
+	std::cout << '\n';
 }
 
 double postfix_form::getValue(const std::string& name) const {
@@ -133,7 +133,7 @@ double postfix_form::getValue(const std::string& name) const {
 		if (var.name == name) return var.value;
 		tmp.pop();
 	}
-	throw std::invalid_argument("Unknown variable");
+	throw std::invalid_argument("Unknown ");
 }
 
 double postfix_form::calculate() {

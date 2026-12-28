@@ -19,7 +19,7 @@ class postfix_form {
 	double getValue(const std::string& name) const;
 
 public:
-	void inputValues(std::istream& input = std::cin, std::ostream& output = std::cout);
+	void inputValues();
 	int priority(char symbol) const;
 	postfix_form(const std::string& str);
 	stack<std::string> getPostfix();
